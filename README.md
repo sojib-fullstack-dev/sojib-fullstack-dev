@@ -22,15 +22,14 @@
 
 
 <!-- About Me Section -->
-<h3>👨‍💻 About Me</h3>
+### 👨‍💻 About Me
 
-I am a **Full Stack Developer** specializing in **MERN Stack & Next.js**. 
-I enjoy building responsive, user-friendly, and scalable web applications.
+I am a **Full Stack Developer** specializing in **MERN Stack & Next.js**. I enjoy building responsive, user-friendly, and scalable web applications.
 
-🚀 Focused on building real-world full-stack applications.
-💬 Ask me about **HTML | CSS | JavaScript | TypeScript | React.js | Next.js | Node.js | Express.js | MongoDB | Tailwind CSS | Better Auth**
-🛠️ Experienced in building REST APIs, authentication systems, database integration, and payment integration.
-📫 Reach me at **samiulhasansojib069@gmail.com**
+- 🚀 Focused on building real-world full-stack applications.
+- 💬 Ask me about **HTML | CSS | JavaScript | TypeScript | React.js | Next.js | Node.js | Express.js | MongoDB | Tailwind CSS | Better Auth**
+- 🛠️ Experienced in building REST APIs, authentication systems, database integration, and payment integration.
+- 📫 Reach me at **samiulhasansojib069@gmail.com**
 
 <hr />
 
