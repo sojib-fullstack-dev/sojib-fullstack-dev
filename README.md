@@ -1,6 +1,6 @@
 <!-- Main Banner Image -->
 <p align="center">
-  <img src="./github-banner.png" alt="Samiul Hasan Sojib Banner" width="100%" />
+  <img src="./banner.jpeg" alt="Samiul Hasan Sojib Banner" width="100%" />
 </p>
 
 <!-- Greeting Line -->
